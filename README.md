@@ -27,7 +27,6 @@
 
 The addon automatically counts mob kills and displays the information directly:
 - In the **tooltip** when hovering over a mob
-- On the **Target Frame** when you target a mob
 
 All data is saved between sessions using `MobKillCounterDB`.
 
