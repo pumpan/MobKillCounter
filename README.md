@@ -47,10 +47,6 @@ This addon is written **exclusively for the WoW 1.12.1 API** and avoids modern f
   - Shows total kills when hovering over a mob
   - Clean and simple tooltip line
 
-- **Target Frame Display**
-  - Displays kill count directly under the target name
-  - Updates instantly when changing targets
-
 - **Lightweight & Efficient**
   - No configuration required
   - No slash commands
@@ -80,9 +76,7 @@ This addon is written **exclusively for the WoW 1.12.1 API** and avoids modern f
 1. Kill mobs as usual
 2. Hover over a mob to see:
    - **Kills: X** in the tooltip
-3. Target a mob to see:
-   - **Kills: X** displayed under the target name
-4. Kill counts are saved automatically and persist between sessions
+3. Kill counts are saved automatically and persist between sessions
 
 ## 🔌 Compatibility
 
