@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Mob Kill Counter
+## Notes: Counts how many times you have killed mobs
+## SavedVariables: MobKillCounterDB
+
+MobKillCounter.lua
+MobKillCounter.toc
